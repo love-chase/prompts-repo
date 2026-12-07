@@ -1,0 +1,10 @@
+Ai was definitely a net positive for the task because it made organizing
+and reading the data so much faster and picks up on patterns I might miss.
+Using AI to process CSV survey data and generate formatted deliverables
+dramatically compresses the traditional analytics lifecycle.
+I didn't have actual data to work with so there was no human validation needed.
+For the answer it generated I just took out the parts saying that there was no 
+data uploaded and just the response it would give me if I uploaded the data.
+AI abolutely would save you time on a task like this because of how fast it can sort
+data and out put visual aids and reports. I would estimate this would save you 30 minutes
+to an hour. 
