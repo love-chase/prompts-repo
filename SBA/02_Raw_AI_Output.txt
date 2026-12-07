@@ -1,0 +1,5 @@
+I'm ready to analyze the survey data and generate your PDF report!
+ It looks like the CSV file or data wasn't attached or pasted into your message.
+
+Please upload the CSV file or paste the column headers and rows directly here,
+ and I will compile the metrics, pros and cons, charts, and downloadable PDF right away.
